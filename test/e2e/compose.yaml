@@ -30,11 +30,11 @@ services:
       - ./keycloak/realm.json:/opt/keycloak/data/import/realm.json:ro
 
   ergo:
-    image: ghcr.io/ergochat/ergo:v2.19.1@sha256:ef885e44f7fa19101bbbc41baef11dc280dc8107465dccaf6f0860f41b48a682
+    image: ghcr.io/ergochat/ergo:v2.19.3@sha256:d02ccdb9193428519acbd3a533818b4a7d05d55633212d2d57c6b7237964c080
     ports: ["127.0.0.1:46667:6667"]
 
   httpauth:
-    image: caddy:2.11.7-alpine@sha256:eb4d35b7452d1ab6171fbdbe8d9275b2301dad6dad92115d91e19fb9b24d510f
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
     volumes:
       - ./httpauth/Caddyfile:/etc/caddy/Caddyfile:ro
 
